@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+#quiz-container {
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #333;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-color: #f0f8ff;
+  }
+
+  #quiz-container {
+    border-color: #007bff;
+  }
+}
